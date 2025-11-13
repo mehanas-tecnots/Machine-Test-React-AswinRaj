@@ -15,6 +15,7 @@ const Cart = () => {
   if (cartItems.length === 0) {
     return (
       <div className="cart-page">
+        
         <h2>Your Cart</h2>
         <div className="empty-cart">
           <p className="empty-cart-message">Your cart is empty</p>
